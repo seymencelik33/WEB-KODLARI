@@ -1,0 +1,775 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Komisyonlar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .accordion {
+            margin: 20px auto;
+            width: 80%;
+            background-color: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .accordion-item {
+            margin-bottom: 10px;
+        }
+        .accordion-header {
+            background-color: #182958;
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+        .accordion-header:hover {
+            background-color: #1D3B6C;
+        }
+        .accordion-content {
+            display: none;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-top: none;
+        }
+        .accordion-content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border: 1px solid #ddd;
+            font-size: 20px;
+        }
+        th {
+            background-color: #182958;
+            color: white;
+        }
+        .text-area-container {
+            margin-top: 18px;
+        }
+        textarea {
+            width: 100%;
+            min-height: 200px;
+            max-height: 600px;
+            padding: 10px;
+            font-size: 18px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            resize: none;
+            box-sizing: border-box;
+        }
+        .footer {
+            background-color: #182958;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 16px;
+        }
+    </style>
+    <script>
+        function toggleAccordionContent(contentId) {
+            const content = document.getElementById(contentId);
+            content.style.display = content.style.display === "none" || content.style.display === "" ? "block" : "none";
+        }
+    </script>
+</head>
+<body>
+    </style>
+    <script>
+        function toggleAccordionContent(contentId) {
+            const content = document.getElementById(contentId);
+            content.style.display = content.style.display === "none" || content.style.display === "" ? "block" : "none";
+        }
+    </script>
+</head>
+<body>
+    <div class="header">
+        </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-1')">
+            <span>AYIKLAMA VE İMHA KOMİSYONU</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-1">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Mehmet TORUNLU</td>
+                    <td>Komisyon Başkanı [E-Arşiv Sorumlusu]</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Yasemin GÖKGÜN</td>
+                    <td>Fiziksel Arşiv Sorumlusu</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Doğuş ÜMİT</td>
+                    <td>Veritabanı İşlem Gözetmeni</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Berk YILDIZ</td>
+                    <td>İmha Gözetmeni</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Seymen ÇELİK</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Döndü ŞAMDAN</td>
+                    <td>Üye</td>
+                </tr>
+            </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-2')">
+            <span>BİLİŞİM MALZEME TALEP DEĞERLENDİRME KOMİSYONU</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-2">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Öğr. Gör. Murat KAYA</td>
+                    <td>Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Şaban KOÇAK</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Derviş ZEREY</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Mehmet Sadık FALAY</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>İMİD Temsilcisi</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>SGDP Temsilcisi</td>
+                    <td>Üye</td>
+                </tr>
+            </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-3')">
+            <span>BİRİM KALİTE KOMİSYONU</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-3">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Prof. Dr. Erdinç AVAROĞLU</td>
+                    <td>Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Yasemin GÖKGÜN</td>
+                    <td>Birim Kalite Sorumlusu</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Seymen ÇELİK</td>
+                    <td>Birim Kalite Temsilcisi</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Berk YILDIZ</td>
+                    <td>Alt Birim Risk Koordinatörü</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Öğr. Gör. Murat KAYA</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Öğr. Gör. Erdem UYSAL</td>
+                    <td>Üye</td>
+                </tr>
+				<tr>
+                    <td>7</td>
+                    <td>Mehmet TORUNLU</td>
+                    <td>Üye</td>
+                </tr>
+				<tr>
+                    <td>8</td>
+                    <td>Ağahan ÖZHAN</td>
+                    <td>Üye</td>
+                </tr>
+            </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-4')">
+            <span>DEĞER TESPİT KOMİSYONU</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-4">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Öğr. Gör. Murat KAYA</td>
+                    <td>Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Nihat ÖZEL</td>
+                    <td>Taşınır Kayıt Yetkilisi</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Şaban KOÇAK</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Ufuk GÖKGÖZ</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Derviş ZEREY</td>
+                    <td>Üye</td>
+                </tr>
+                </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+	
+	 <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-5')">
+            <span>DEMİRBAŞ EŞYALARI KAYITTAN DÜŞÜRME KOMİSYONU</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-5">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Öğr. Gör. Murat KAYA</td>
+                    <td>Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Nihat ÖZEL</td>
+                    <td>Taşnır Kayıt Yetkilisi</td>
+                </tr>
+				<tr>
+                    <td>3</td>
+                    <td>Berk YILDIZ</td>
+                    <td>İmha Gözetmeni</td>
+                </tr
+                <tr>
+                    <td>4</td>
+                    <td>Şaban KOÇAK</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Mehmet Sadık FALAY</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Ufuk GÖKGÖZ</td>
+                    <td>Üye</td>
+                </tr>
+         </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+	</div>
+	
+	 <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-7')">
+            <span>MEVZUAT HAZIRLAMA VE GÜNCELLEME KOMİSYONU</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-7">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Öğr. Gör. Murat KAYA</td>
+                    <td>Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Mehmet TORUNLU</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Ağahan ÖZHAN</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Berk YILDIZ</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Seymen ÇELİK</td>
+                    <td>Üye</td>
+                </tr>
+            </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+	
+	 <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-8')">
+            <span>MUAYENE VE KABUL KOMİSYONU [SATINALMA]</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-8">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Mehmet TORUNLU</td>
+                    <td>Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Şaban KOÇAK</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Ufuk GÖKGÖZ</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Nihat ÖZEL</td>
+                    <td>Taşınır Kayıt Yetkilisi</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Ağahan ÖZHAN</td>
+                    <td>Yedek Üye</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Derviş ZEREY</td>
+                    <td>Yedek Üye</td>
+                </tr>
+            </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+	
+	 <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-9')">
+            <span>PİYASA ARAŞTIRMA KOMİSYONU [SATINALMA]</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-9">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Öğr. Gör. Murat KAYA</td>
+                    <td>Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Mehmet TORUNLU</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Ağahan ÖZHAN</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Berk YILDIZ</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Ufuk GÖKGÖZ</td>
+                    <td>Üye</td>
+                </tr>
+            </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+	
+	 <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-10')">
+            <span>RİSK DEĞERLENDİRME VE YÖNETİMİ KOMİSYONU</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-10">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Prof. Dr. Erdinç AVAROĞLU</td>
+                    <td>Birim Risk Koordinatörü</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Berk YILDIZ</td>
+                    <td>Alt Birim Risk Koordinatörü</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Öğr. Gör. Murat KAYA</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Öğr. Gör. Erdem UYSAL</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Mehmet TORUNLU</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Yasemin GÖKGÜN</td>
+                    <td>Üye</td>
+                </tr>
+				<tr>
+                    <td>7</td>
+                    <td>Ağahan ÖZHAN</td>
+                    <td>Üye</td>
+                </tr>
+            </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+	
+	 <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-11')">
+            <span>SAYIM KOMİSYONU</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-11">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Mehmet TORUNLU</td>
+                    <td>Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Nihat ÖZEL</td>
+                    <td>Taşınır Kayıt Yetkilisi</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Nesibe KARATAŞ</td>
+                    <td>Üye</td>
+                </tr>
+               </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+	
+	 <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-12')">
+            <span>SIFIR ATIK ALT KOMİSYONU</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-12">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Yasemin GÖKGÜN</td>
+                    <td>Alt Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Seymen ÇELİK</td>
+                    <td>Üye</td>
+                </tr>
+            </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+	
+	 <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-13')">
+            <span>TEKNİK ŞARTNAME HAZIRLAMA KOMİSYONU [SATINALMA]</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-13">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Ağahan ÖZHAN</td>
+                    <td>Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Öğr. Gör. Murat KAYA</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Mehmet TORUNLU</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Şaban KOÇAK</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Mehmet Sadık FALAY</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Ufuk GÖKGÖZ</td>
+                    <td>Üye</td>
+                </tr>
+				<tr>
+                    <td>7</td>
+                    <td>Derviş ZEREY</td>
+                    <td>Üye</td>
+                </tr>
+            </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+	
+	 <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-14')">
+            <span>YAKLAŞIK MALİYET TESPİT KOMİSYONU [SATINALMA]</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-14">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Ağahan ÖZHAN</td>
+                    <td>Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Mehmet TORUNLU</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Nihat ÖZEL</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Öğr. Gör. Erdem UYSAL</td>
+                    <td>Yedek Üye</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Yasemin GÖKGÜN</td>
+                    <td>Yedek Üye</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Döndü ŞAMDAN</td>
+                    <td>Yedek Üye</td>
+                </tr>
+            </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+	
+	 <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordionContent('content-15')">
+            <span>ZAYIF AKIM TEKNİK İNCELEME KOMİSYONU</span>
+            <span>&#9660;</span>
+        </div>
+        <div class="accordion-content" id="content-15">
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Adı Soyadı</th>
+                    <th>Komisyon Görevi</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Ağahan ÖZHAN</td>
+                    <td>Komisyon Başkanı</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Ufuk GÖKGÖZ</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Hadi KAYA</td>
+                    <td>Üye</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Sedat AKDENİZ</td>
+                    <td>Üye</td>
+                </tr>
+            </table>
+            <div class="text-area-container">
+                <label for="textarea-1" style="font-weight: bold;">Çalışma Esasları:</label>
+                <p>İçerik Hazırlanıyor...</p>
+            </div>
+        </div>
+    </div>
+	<script>
+        // Accordion açma/kapama fonksiyonu
+        function toggleAccordion(header) {
+            const content = header.nextElementSibling;
+            content.style.display = content.style.display === "block" ? "none" : "block";
+        }
+
+        // Textarea yüksekliğini dinamik olarak ayarlama fonksiyonu
+        function adjustHeight(textarea) {
+            // Textarea'nın yüksekliğini sıfırlayıp, içeriğe göre ayarlama
+            textarea.style.height = "auto";
+            textarea.style.height = textarea.scrollHeight + "px";
+        }
+    </script>
+	</div>
+        <div class="footer">
+        <p>&copy; 2024 T.C. Mersin Üniversitesi</p>
+</body>
